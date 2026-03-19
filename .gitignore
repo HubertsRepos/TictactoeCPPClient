@@ -1,0 +1,7 @@
+build*/
+debug/
+release/
+*.pro.user
+*.exe
+*.o
+*.obj
